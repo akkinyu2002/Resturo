@@ -1,0 +1,6 @@
+{
+  "name": "Patan Hearth QR Ordering",
+  "description": "Smart QR restaurant ordering, one-click table service requests, kitchen display, and Google Sheets management system for Nepali cafes and restaurants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
